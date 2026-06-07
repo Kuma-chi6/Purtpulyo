@@ -1,0 +1,241 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.navbar{
+    background-color: hsl(153, 46%, 20%);
+    padding: 10px;
+    height: 37px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Segoe UI';
+}
+
+.navbar ul{
+    color: white;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    font-size: 15px;
+    padding: 2px;
+    margin: 2px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+}
+
+.navbar b{
+    font-size: 1.3em;
+}
+
+header{
+    background-image: linear-gradient(to right, #127a4a, #52b788);
+    padding: 80px;
+    display: block;
+    font-family: 'Segoe UI';
+}
+
+header h1{
+    font-size: 3em;
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-top: 10px;
+}
+
+header p{
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding: 5px;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px;
+    font-size: 18px;
+}
+
+header button{
+    padding: 14px 32px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    color: #127a4a;
+    margin: auto;
+    display: block;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+main{
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI';
+    margin: 0px;
+    padding-top: 30px;
+}
+
+main #mainH3{
+    color: #127a4a;
+    font-size: 1.5em;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+main .cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 50px;
+    padding: 10px;
+    text-align: center;
+    gap: 10px;
+}
+
+main .card1, .card2, .card3{
+    flex-shrink: 0;
+    flex: 0 0 150px;
+    background-color: white;
+    padding: 30px;
+    margin: 5px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 12px hsla(0, 0%, 0%, 0.377);
+}
+
+main h4{
+    padding: 5px;
+    color: #127a4a;
+}
+
+main p{
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+main .About-Me{
+    margin-top: 40px;
+    padding: 80px 30px;
+    background-color: white;
+    font-family: 'Segoe UI';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+main img{
+    width: 200px;
+    height: 200px;
+    box-shadow: 0px 4px 12px #127a4a;
+    border-radius: 100px;
+    object-fit: cover;
+    transform: scale(0.9) translateX(40px);
+}
+
+main #p1{
+    max-width: 280px;
+    transform: translateX(-10px) translateY(-10px);
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+main #aboutmeH3{
+    color: #127a4a;
+    font-size: 1.6em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+    white-space: nowrap;
+    transform: translateX(-90px) translateY(-5px);
+}
+
+main .forms{
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    font-family: 'Segoe UI';
+}
+
+main #formH3{
+    color: #127a4a;
+    font-size: 2em;
+}
+
+main #name{
+    padding: 9px;
+    width: 300px;
+}
+
+main #name, #email, #message{
+    box-sizing: border-box;
+    box-shadow: 0px 0.3px 1px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}
+
+main #email{
+    margin-top: -15px;
+    padding: 9px;
+    width: 300px;
+}
+
+main #message{
+    margin-top: -15px;
+    padding: 5px 15px;
+    resize: none;
+    width: 300px;
+    height: 100px;
+}
+
+main #message::placeholder{
+    position: relative;
+    top: -28px;
+    right: 7px;
+}
+
+main #formButton{
+    padding: 12px 35px;
+    background-color: #168551;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    color: white;
+    margin: auto;
+    display: block;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-top: -16px;
+    transform: scale(0.9);
+}
+
+footer{
+    background-color: hsl(153, 46%, 20%);
+    padding: 10px;
+    height: 37px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI';
+}
+
+footer p{
+    margin-top: 10px;
+    font-size: 15px;
+    color: #888787;
+    line-height: 1.5;
+}
